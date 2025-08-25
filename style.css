@@ -1,0 +1,156 @@
+:root {
+  --blue-100: hsl(225, 100%, 94%);
+  --blue-700: hsl(245, 75%, 52%);
+  --blue-700-light: hsl(245, 75%, 80%);
+  --hover-clr: hsl(245, 83%, 68%);
+
+  --blue-50: hsl(225, 100%, 98%);
+  --gray-600: hsl(224, 23%, 55%);
+  --blue-950: hsl(223, 47%, 23%);
+  --white: hsl(0, 0%, 100%);
+
+  --fs-body: 1.6rem;
+  --fw-500: 500;
+  --fw-700: 700;
+  --fw-900: 900;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+button {
+  font: inherit;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+body {
+  font-family: "Red Hat Display", sans-serif;
+  background-color: var(--blue-100);
+  min-height: 100vh;
+  min-height: 100dvh;
+  font-size: var(--fs-body);
+  text-align: center;
+}
+
+.background-image {
+  width: 100%;
+}
+
+main {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  max-width: 40rem;
+  width: 90%;
+  background-color: var(--white);
+  border-radius: 2rem;
+  overflow: hidden;
+  box-shadow: 0 1rem 5rem rgba(0, 0, 0, 0.1);
+}
+
+.order-summary__illustration {
+  width: 100%;
+  aspect-ratio: 450/220;
+}
+
+.order-summary__content {
+  display: flex;
+  flex-direction: column;
+  padding: 3rem;
+  gap: 2rem;
+}
+
+h1 {
+  font-size: 2.7rem;
+  line-height: 100%;
+  font-weight: var(--fw-900);
+  color: var(--blue-950);
+}
+
+p {
+  color: var(--gray-600);
+  font-weight: var(--fw-500);
+}
+
+.plan {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem;
+  background-color: var(--blue-50);
+  border-radius: 1.5rem;
+  gap: 1rem;
+}
+
+.plan__details-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.plan__icon {
+  aspect-ratio: 1/1;
+  width: 4.8rem;
+  height: 4.8rem;
+}
+
+.plan__info span {
+  display: block;
+  margin: auto;
+}
+
+.plan__info span:first-child {
+  color: var(--blue-950);
+  font-weight: var(--fw-900);
+}
+
+.plan__info span:last-child {
+  color: var(--gray-600);
+}
+
+.plan__change-link {
+  font-weight: var(--fw-700);
+  transition: all 0.3s ease;
+}
+
+.plan__change-link:hover {
+  color: var(--hover-clr);
+  text-decoration: none;
+}
+
+.payment-btn {
+  background-color: var(--blue-700);
+  color: var(--blue-50);
+  padding: 1.5rem;
+  border-radius: 1rem;
+  box-shadow: 0 1rem 2rem var(--blue-700-light);
+  transition: background-color 0.3s ease;
+}
+
+.payment-btn:hover {
+  background-color: var(--hover-clr);
+}
+
+.cancel-order-btn {
+  background: transparent;
+  color: var(--gray-600);
+  transition: background-color 0.3s ease-in-out;
+}
+
+.cancel-order-btn:hover {
+  color: var(--blue-950);
+}
+
+button {
+  cursor: pointer;
+  outline: none;
+  border: none;
+  font-weight: var(--fw-700);
+} 
